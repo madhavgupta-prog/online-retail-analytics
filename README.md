@@ -27,6 +27,9 @@ End-to-end business analytics project: data cleaning, SQL analysis, RFM customer
 ## Dashboard
 ![Dashboard](dashboard/dashboard_screenshot.png)
 
+## SQL Queries
+![Query](dashboard/test_results.png)
+
 ## Files
 - `notebooks/01_cleaning.ipynb` — data cleaning & RFM analysis
 - `sql/queries.sql` — business SQL queries
